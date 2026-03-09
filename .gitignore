@@ -6,7 +6,11 @@ node_modules
 .netlify
 .wrangler
 /.svelte-kit
+/.svelte-kit-local
 /build
+dist
+coverage
+*.log
 
 # OS
 .DS_Store
@@ -17,6 +21,7 @@ Thumbs.db
 .env.*
 !.env.example
 !.env.test
+.envrc
 
 # Vite
 vite.config.js.timestamp-*
@@ -25,11 +30,30 @@ vite.config.ts.timestamp-*
 # Yarn local state
 .yarn/install-state.gz
 
+# IDE/editor local files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# TypeScript/tooling caches
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.cache/
+
 # Local cert/private key material
 certs/**/*
 !certs/**/.gitkeep
+docker/certs/**/*
+!docker/certs/**/.gitkeep
+*.crt
+*.cer
+*.pem
 *.key
 *.pfx
+*.p12
 
 # Temporary local-only mail relay test files (contains hardcoded infra/recipients)
 src/lib/server/mail/notifications.ts
